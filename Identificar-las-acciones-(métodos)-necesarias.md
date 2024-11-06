@@ -31,7 +31,8 @@ generarReporte(): Método para generar un reporte de ventas o desempeño.
 mostrarVentas(): Método para mostrar las ventas realizadas por un vendedor.
 
 # Posible código para umple con los métodos agregados a sus clases (adaptar a umple)
-`class Cliente {
+
+```class Cliente {
   String id_cliente;
   String nombre;
   String apellido;
@@ -112,7 +113,7 @@ class Vendedor extends Empleado {
   // Métodos (Acciones)
   void mostrarVentas();
 }
-`
+```
 # Ajustar la base de datos y el código en Python:
 
 ### Luego de agregar las acciones, necesitamos integrarlas en la base de datos SQLite y el código de Python, seguir estos pasos:
