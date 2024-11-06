@@ -124,7 +124,7 @@ class Vendedor extends Empleado {
 
 2. Modificar las clases en Python para incluir estas acciones: Ejemplo de cómo se podria escribir las clases en Python con las acciones que acabamos de definir:
 
-`import sqlite3
+```import sqlite3
 
 class Cliente:
     def __init__(self, id_cliente, nombre, apellido, edad, genero, email, telefono):
@@ -188,4 +188,4 @@ class Compra:
     def confirmarCompra(self):
         # Confirma la compra y la guarda en la base de datos
         pass
-`
+```
